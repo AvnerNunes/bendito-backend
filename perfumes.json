@@ -1,0 +1,146 @@
+[
+  {
+    "id": 1,
+    "name": "Asad Elixir",
+    "brand": "Lattafa",
+    "size": "100ml",
+    "image": "https://m.media-amazon.com/images/I/51kjUXnMPIL._AC_UF350,350_QL80_.jpg",
+    "category": "arabes"
+  },
+  {
+    "id": 2,
+    "name": "Yara Elixir",
+    "brand": "Lattafa",
+    "size": "100ml",
+    "image": "https://cdn.sistemawbuy.com.br/arquivos/feb5eb39b3a2004abcc3bcd79041ba64/produtos/690e877a13336/15392783636-yara-elixir2-690e87923afc2.jpg",
+    "category": "arabes"
+  },
+  {
+    "id": 3,
+    "name": "Afeef",
+    "brand": "Lattafa",
+    "size": "100ml",
+    "image": "https://azperfumes.vteximg.com.br/arquivos/ids/176324-1000-1000/Afeef-Lattafa-Eau-De-Parfum-Feminino.jpg",
+    "category": "arabes"
+  },
+  {
+    "id": 6,
+    "name": "Asad Burbon",
+    "brand": "Lattafa",
+    "size": "100ml",
+    "image": "https://www.giraofertas.com.br/wp-content/uploads/2025/01/Asad-Bourbon-Lattafa-Eau-de-Parfum-Masculino-03.jpg",
+    "category": "arabes"
+  },
+  {
+    "id": 7,
+    "name": "Fakhar Silver",
+    "brand": "Lattafa",
+    "size": "100ml",
+    "image": "https://www.majuparfumsbr.com.br/wp-content/uploads/2025/03/8e05e4c503f0e6e23d45c7b49a83ccd0.jpg",
+    "category": "arabes"
+  },
+  {
+    "id": 8,
+    "name": "Glacier ultra",
+    "brand": "Maison Alhambra",
+    "size": "100ml",
+    "image": "https://m.media-amazon.com/images/I/6167buyPEYL._AC_UF1000,1000_QL80_.jpg",
+    "category": "arabes"
+  },
+  {
+    "id": 9,
+    "name": "So Candid Rouge",
+    "brand": "Maison Alhambra",
+    "size": "100ml",
+    "image": "https://acdn-us.mitiendanube.com/stores/001/167/965/products/15189292612_f684ef593cf2e634d7c0e66af63de953-ec07270e1cfbf3175817016114980191-1024-1024.jpeg",
+    "category": "arabes"
+  },
+  {
+    "id": 10,
+    "name": "Yara Moi",
+    "brand": "Lattafa",
+    "size": "100ml",
+    "image": "https://images.tcdn.com.br/img/img_prod/1144493/perfume_yara_moi_eau_de_parfum_lattafa_100ml_feminino_6714_1_bcfbc99270efeb0d9ff355ab5101136f.jpg",
+    "category": "arabes"
+  },
+  {
+    "id": 11,
+    "name": "Liquid Brun",
+    "brand": "French Avenue",
+    "size": "100ml",
+    "image": "https://images.tcdn.com.br/img/img_prod/1144493/perfume_liquid_brun_french_avenue_eau_de_parfum_100ml_masculino_7950_1_18548382a0ebd2a826ea46b57d937bed.jpg",
+    "category": "arabes"
+  },
+  {
+    "id": 12,
+    "name": "Sakeena",
+    "brand": "Lattafa",
+    "size": "100ml",
+    "image": "https://www.majuparfumsbr.com.br/wp-content/uploads/2023/07/3d839464564a938594a8f7e1a38174ef.jpeg",
+    "category": "arabes"
+  },
+  {
+    "id": 13,
+    "name": "Emaan",
+    "brand": "Lattafa",
+    "size": "100ml",
+    "image": "https://aromedecapelin.cdn.magazord.com.br/img/2023/10/produto/4370/14f889e71ea91f7b6b88627ee2d9af38-2.jpeg",
+    "category": "arabes"
+  },
+  {
+    "id": 14,
+    "name": "Your Touch",
+    "brand": "Maison Alhambra",
+    "size": "100ml",
+    "image": "https://azaharlenceria.com/files/product_images/2024/10/06/YOUR%20TOUCH%20WOMEN%20%28copia%29-Photoroom.jpg",
+    "category": "arabes"
+  },
+  {
+    "id": 15,
+    "name": "Asad",
+    "brand": "Lattafa",
+    "size": "100ml",
+    "image": "https://imageswscdn.wslojas.com.br/files/28918/produto-perfume-arabe-masculino-asad-edp-100ml-9374.png",
+    "category": "arabes"
+  },
+  {
+    "id": 16,
+    "name": "Watani Intense",
+    "brand": "Lattafa",
+    "size": "100ml",
+    "image": "https://cdn.awsli.com.br/2380/2380440/produto/295574011/watani-intense-k2ck44set6.jpg",
+    "category": "arabes"
+  },
+  {
+    "id": 17,
+    "name": "Angel",
+    "brand": "Thierry Mugler",
+    "size": "100ml",
+    "image": "https://cdn.awsli.com.br/600x450/593/593945/produto/31675377/c81f70fde0.jpg",
+    "category": "designer"
+  },
+  {
+    "id": 18,
+    "name": "Miss Dior",
+    "brand": "Dior",
+    "size": "100ml",
+    "image": "https://www.sephora.com.br/dw/image/v2/BFJC_PRD/on/demandware.static/-/Sites-masterCatalog_Sephora/pt_BR/dwb91b55b0/images/hi-res-BR/Frag/Nova%20pasta/Maria%20Helena/2.%203348901419369_1000px.jpg",
+    "category": "designer"
+  },
+  {
+    "id": 19,
+    "name": "Prada Candy",
+    "brand": "Prada",
+    "size": "100ml",
+    "image": "https://www.sephora.com.br/dw/image/v2/BFJC_PRD/on/demandware.static/-/Sites-masterCatalog_Sephora/pt_BR/dwab6a3ab1/images/hi-res-BR/8435137727087.02_1000px.jpg",
+    "category": "designer"
+  },
+  {
+    "id": 20,
+    "name": "Classique",
+    "brand": "Jean Paul Gaultier",
+    "size": "100ml",
+    "image": "https://cdn.sistemawbuy.com.br/arquivos/feb5eb39b3a2004abcc3bcd79041ba64/produtos/641885e981d2f/classique-edt-3-64190188a57b9.jpg",
+    "category": "designer"
+  }
+]
