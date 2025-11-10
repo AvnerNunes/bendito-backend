@@ -9,7 +9,7 @@ const app = express();
 const PORT = process.env.PORT || 4000;
 
 const ADMIN_USER = process.env.ADMIN_USER || "admin";
-const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD || "bendito123";
+const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD || "Raul@1212";
 const JWT_SECRET = process.env.JWT_SECRET || "troque-esta-senha-secreta";
 
 // caminho do arquivo JSON
